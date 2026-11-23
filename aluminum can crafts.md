@@ -2,7 +2,7 @@
 id: aluminum-can-crafts
 title: aluminum can crafts
 type: concept
-tags: []
+tags: [reuse]
 created: 2026-09-11
 ---
 

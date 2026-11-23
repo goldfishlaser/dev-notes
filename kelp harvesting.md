@@ -39,6 +39,7 @@ New moon or Full moon
 
 ## Links
 [[foraging]]
+[[konbu]]
 https://wildlife.ca.gov/Conservation/Marine/Kelp/Recreational-Harvest
 
 [foraging]: foraging "foraging"

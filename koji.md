@@ -11,7 +11,7 @@ created: 2026-10-28
 ## Core idea
 Aspergillus oryzae
 grown on cooked grains or beans
-Used for [[sake]], [[miso]], [[soy sauce]], and[[shio koji]]
+Used for [[sake]], [[miso]], [[soy sauce]], [[koji natto]] and[[shio koji]]
 a standard culinary batch of koji rice is harvested after 48 hours
 
 Koji spores, known in Japanese as tane-koji (seed koji) or koji-kin, are produced by letting a batch of koji complete its entire reproductive life cycle.

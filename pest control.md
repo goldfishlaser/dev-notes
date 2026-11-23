@@ -15,7 +15,9 @@ soil pests - TODO
 
 foliage pests - TODO 
 
-mice - controlled by mice birth control, traps, allegedly do not like the smell of peppermint, clove, eucalyptus, and cinnamon. limit their access to cardboard, fabrics, food, water, and tissues. 
+[[mouse control]] 
+
+[[deer control]]
 
 ## Links
 [[disease control]]
